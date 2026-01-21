@@ -1,0 +1,24 @@
+{
+  "name": "jollibee",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "react",
+    "supabase"
+  ],
+  "homepage": "https://github.com/Johsh926/Jabi#readme",
+  "bugs": {
+    "url": "https://github.com/Johsh926/Jabi/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Johsh926/Jabi.git"
+  },
+  "license": "ISC",
+  "author": "Joshua Porras",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
